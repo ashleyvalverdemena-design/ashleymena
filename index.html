@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Símbolos Patrios de Costa Rica</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+background: linear-gradient(to bottom, white, #005B96, red); background-attachment: fixed"
+    }
+
+    header {
+      background-color: #005b96;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 16px;
+    }
+
+    /* Carrusel */
+    .carousel-container {
+      overflow: hidden;
+      width: 100%;
+      background-color: #e1e1e1;
+      padding: 20px 0;
+    }
+
+    .carousel-track {
+      display: flex;
+      animation: scroll 30s linear infinite;
+    }
+
+    .carousel-track img {
+      height: 200px;
+      margin: 0 15px;
+      border-radius: 10px;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Info boxes */
+    .info-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .box {
+      background-color: white;
+      width: 220px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .box img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .box button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      background-color: #005b96;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .modal-content img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .close-btn {
+      margin-top: 15px;
+      background: red;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Galería de Símbolos Patrios</h1>
+  <p>Conoce la historia y significado de cada símbolo nacional</p>
+</header>
+
+<!-- Carrusel -->
+<div class="carousel-container">
+  <div class="carousel-track">
+    <img src="simbolospatrios/bandera.png" alt="Bandera">
+    <img src="simbolospatrios/escudo.jpg" alt="Escudo">
+    <img src="simbolospatrios/himmno.jpg" alt="Himno">
+    <img src="simbolospatrios/antorcha.jpg" alt="Antorcha">
+    <img src="simbolospatrios/carreta.jpg" alt="Carreta">
+    <img src="simbolospatrios/yiguirro.jpg" alt="Yigüirro">
+    <img src="simbolospatrios/Flor.jpg" alt="Guaria Morada">
+    <img src="simbolospatrios/guana.jpg" alt="Árbol de Guanacaste">
+  </div>
+</div>
+
+<!-- Cajas de información -->
+<div class="info-boxes">
+  <div class="box">
+    <img src="simbolospatrios/bandera.png" alt="Bandera">
+    <h3>Bandera de Costa Rica</h3>
+    <button onclick="abrirModal('Bandera de Costa Rica', 'simbolospatrios/bandera.png', 'Representa los ideales de libertad, paz y esfuerzo del pueblo costarricense.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/escudo.jpg" alt="Escudo">
+    <h3>Escudo Nacional</h3>
+    <button onclick="abrirModal('Escudo Nacional', 'simbolospatrios/escudo.jpg', 'Simboliza la geografía, historia y riqueza natural del país.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/himmno.jpg" alt="Himno">
+    <h3>Himno Nacional</h3>
+    <button onclick="abrirModal('Himno Nacional', 'simbolospatrios/himmno.jpg', 'El himno representa la paz y el amor patrio en la nación.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/antorcha.jpg" alt="Antorcha">
+    <h3>Antorcha de la Independencia</h3>
+    <button onclick="abrirModal('Antorcha de la Independencia', 'simbolospatrios/antorcha.jpg', 'Simboliza la libertad y la llegada de la independencia a Centroamérica.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/carreta.jpg" alt="Carreta">
+    <h3>Carreta Típica</h3>
+    <button onclick="abrirModal('Carreta Típica', 'simbolospatrios/carreta.jpg', 'Elemento tradicional que representa el trabajo agrícola del país.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/yiguirro.jpg" alt="Yigüirro">
+    <h3>Yigüirro</h3>
+    <button onclick="abrirModal('Yigüirro', 'simbolospatrios/yiguirro.jpg', 'Ave nacional de Costa Rica, conocida por su melodioso canto.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/flor.jpg" alt="Guaria">
+    <h3>Guaria Morada</h3>
+    <button onclick="abrirModal('Guaria Morada', 'simbolospatrios/flor.jpg', 'Flor nacional, símbolo de belleza y cultura costarricense.')">Ver más</button>
+  </div>
+
+  <div class="box">
+    <img src="simbolospatrios/guana.jpg" alt="Guanacaste">
+    <h3>Árbol de Guanacaste</h3>
+    <button onclick="abrirModal('Árbol de Guanacaste', 'simbolospatrios/guana.jpg', 'Árbol nacional, símbolo de la protección y riqueza natural.')">Ver más</button>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2 id="modalTitulo"></h2>
+    <img id="modalImagen" src="" alt="">
+    <p id="modalDescripcion"></p>
+    <button class="close-btn" onclick="cerrarModal()">Cerrar</button>
+  </div>
+</div>
+
+<script>
+  function abrirModal(titulo, imagen, descripcion) {
+    document.getElementById("modalTitulo").innerText = titulo;
+    document.getElementById("modalImagen").src = imagen;
+    document.getElementById("modalDescripcion").innerText = descripcion;
+    document.getElementById("modal").style.display = "flex";
+  }
+
+  function cerrarModal() {
+    document.getElementById("modal").style.display = "none";
+  }
+
+  // Cierra el modal al hacer clic fuera del contenido
+  window.addEventListener("click", function(event) {
+    const modal = document.getElementById("modal");
+    if (event.target === modal) {
+      cerrarModal();
+    }
+  });
+</script>
+<footer style="background-color: rgba(255, 255, 255, 0.8); color: rgb(244, 0, 0); text-align: center; padding: 15px;">
+  Derechos reservados - Especialidad Desarrollo Web 10-1
+</footer>
+
+</body>
+</html>
